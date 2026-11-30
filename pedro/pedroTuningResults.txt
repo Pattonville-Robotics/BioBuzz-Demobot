@@ -1,0 +1,41 @@
+Created at 2026-11-09 20:04:12.36
+Opening constants file /storage/emulated/0/FIRST/java/src/org/firstinspires/ftc/teamcode/pedro/Constants.java
+--- Drivetrain: Found Constants file ---
+* Using Mecanum drivetrain
+frontLeftName: leftFront
+frontRightName: rightFront
+backLeftName: leftBack
+backRightName: rightBack
+frontLeftDirection: FORWARD
+frontRightDirection: REVERSE
+backLeftDirection: FORWARD
+backRightDirection: REVERSE
+* Mecanum Drivetrain configuration successfully initialized
+--- Localizer: Found Constants file ---
+* Using Pinpoint localizer
+name: pinpoint
+podType: goBILDA_4_BAR_POD
+xPodOffset: 0.6972982752041553
+yPodOffset: 4.525223078690177
+xPodDirection: FORWARD
+yPodDirection: FORWARD
+* Pinpoint Localizer configuration successfully initialized
+--- Algorithm: Found Constants file ---
+* Using Foresight algorithm
+primaryTranslationalForward: 0.17093325545982527
+secondaryTranslationalForward: 0.06315527047170015
+primaryTranslationalLateral: 0.2511833431196349
+secondaryTranslationalLateral: 0.09280553354016499
+forwardTranslationalThreshold: 2.5
+lateralTranslationalThreshold: 2.5
+coast: 0.02056012966589839
+brake: 0.01747611021601363
+headingFeedback: 6.3456625130883815
+headingBrakeCoefficients: 0.06411745227122594, 0.002723216407069673
+linearBrakeCoefficients: 0.042949429668350414, 0.042955872445727274
+quadraticBrakeCoefficients: 0.0019615448323202014, 0.0022127861985189925
+maxAchievableForwardVelocity: 49.24315034293753
+maxAchievableStrafeVelocity: 44.75438389286493
+naturalForwardDeceleration: 43.60689562732942
+naturalStrafeDeceleration: 65.22385129704244
+* Foresight Algorithm configuration successfully initialized
